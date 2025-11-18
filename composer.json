@@ -1,0 +1,13 @@
+{
+  "name": "app/crud",
+  "description": "CRUD modular em PHP para estudo e futura migração ao Laravel",
+  "autoload": {
+      "psr-4": {
+          "Core\\": "core/",
+          "App\\": "src/"
+      }
+  },
+  "require": {
+    "vlucas/phpdotenv": "^5.6"
+  }
+}
